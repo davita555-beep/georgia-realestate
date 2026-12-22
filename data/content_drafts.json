@@ -1,0 +1,24 @@
+{
+  "market_summary_ka": "თბილისის უძრავი ქონების ბაზრის მიმოხილვა (tbilisiprice.ge)\n\n• დიღომი: $1344.5/მ² (382 განცხადება)\n• დიდუბე: $1632.5/მ² (128 განცხადება)\n• ვაკე: $2188.0/მ² (128 განცხადება)\n• ვაშლიჯვარი: $1345.0/მ² (128 განცხადება)\n• ვერა: $2119.0/მ² (128 განცხადება)",
+  "market_summary_en": "Tbilisi Real Estate Market Snapshot (tbilisiprice.ge)\n\n• დიღომი: $1344.5/m² (382 listings)\n• დიდუბე: $1632.5/m² (128 listings)\n• ვაკე: $2188.0/m² (128 listings)\n• ვაშლიჯვარი: $1345.0/m² (128 listings)\n• ვერა: $2119.0/m² (128 listings)",
+  "deal_posts": [
+    {
+      "listing_id": 31602747,
+      "district": "სოლოლაკი",
+      "post_ka": "საინტერესო შეთავაზება: სოლოლაკი\nფართი: 160.0 მ² | ფასი: $150,080 ($938.0/მ²)\nრაიონის მედიანაზე 54.5%-ით დაბალი ფასი (მედიანა: $2063.0/მ²)\nწყარო: https://home.ss.ge/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-sololakshi-31602747",
+      "post_en": "Below-market deal in სოლოლაკი\nArea: 160.0 m² | Price: $150,080 ($938.0/m²)\n54.5% below district median ($2063.0/m²)\nListing: https://home.ss.ge/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-sololakshi-31602747"
+    },
+    {
+      "listing_id": 35326138,
+      "district": "ავლაბარი",
+      "post_ka": "საინტერესო შეთავაზება: ავლაბარი\nფართი: 38.0 მ² | ფასი: $33,022 ($869.0/მ²)\nრაიონის მედიანაზე 53.2%-ით დაბალი ფასი (მედიანა: $1857.0/მ²)\nწყარო: https://home.ss.ge/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-avlabarshi-35326138",
+      "post_en": "Below-market deal in ავლაბარი\nArea: 38.0 m² | Price: $33,022 ($869.0/m²)\n53.2% below district median ($1857.0/m²)\nListing: https://home.ss.ge/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-avlabarshi-35326138"
+    },
+    {
+      "listing_id": 35299577,
+      "district": "ფონიჭალა",
+      "post_ka": "საინტერესო შეთავაზება: ფონიჭალა\nფართი: 90.0 მ² | ფასი: $38,070 ($423.0/მ²)\nრაიონის მედიანაზე 52.8%-ით დაბალი ფასი (მედიანა: $896.0/მ²)\nწყარო: https://home.ss.ge/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35299577",
+      "post_en": "Below-market deal in ფონიჭალა\nArea: 90.0 m² | Price: $38,070 ($423.0/m²)\n52.8% below district median ($896.0/m²)\nListing: https://home.ss.ge/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35299577"
+    }
+  ]
+}

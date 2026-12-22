@@ -54,7 +54,7 @@ SUBDISTRICT_IDS = [
 
 BASE_SEARCH_URL = (
     "https://home.ss.ge/ka/udzravi-qoneba/l/bina/iyideba"
-    "?cityIdList=95&currencyId=1&subdistrictIds={}"
+    "?cityIdList=95&currencyId=2&subdistrictIds={}"
 )
 
 # conditionIds as used by the ss.ge search API
@@ -67,7 +67,7 @@ CONDITION_IDS: dict[str, int] = {
 
 CONDITION_SEARCH_URL = (
     "https://home.ss.ge/ka/udzravi-qoneba/l/bina/iyideba"
-    "?cityIdList=95&currencyId=1&subdistrictIds={subdistrict_id}&conditionIds={condition_id}"
+    "?cityIdList=95&currencyId=2&subdistrictIds={subdistrict_id}&conditionIds={condition_id}"
 )
 
 # URL slug → Georgian nominative name.
@@ -666,7 +666,7 @@ def run_enrichment(db: dict[str, dict], max_enrich: int | None = None,
     Logs listing_id progress every log_every fetches."""
     pending = [
         e for e in db.values()
-        if (e.get("enrichment_status") != "complete" or e.get("listing_published_date") is None)
+        if e.get("href") and (e.get("enrichment_status") != "complete" or e.get("listing_published_date") is None)
         and e.get("enrichment_attempts", 0) < 3
     ]
     total_pending = len(pending)
@@ -1116,7 +1116,7 @@ if __name__ == "__main__":
 
         print("\n=== Enrichment status — all 10 ===")
         for e in entries:
-            print(f"  {e['listing_id']}  {e['enrichment_status']:<12}  attempts={e['enrichment_attempts']}")
+            print(f"  {e.get('listing_id')}  {e.get('enrichment_status', 'skipped'):<12}  attempts={e.get('enrichment_attempts', 0)}")
 
         conditions = Counter(e["condition"] for e in entries if e.get("condition"))
         projects   = Counter(e["project_type"] for e in entries if e.get("project_type"))
