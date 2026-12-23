@@ -323,10 +323,17 @@ export default function Home() {
   }
 
   if (loading) return (
-    <div className="min-h-screen hero-gradient flex items-center justify-center">
-      <div className="text-center">
-        <div className="w-10 h-10 border-2 border-white border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-        <p className="text-white/70 text-sm">{lang === "ka" ? "იტვირთება..." : "Loading prices..."}</p>
+    <div className="min-h-screen hero-gradient flex items-center justify-center px-6 text-center">
+      <div className="max-w-xl">
+        <h1 className="text-3xl md:text-4xl font-bold text-white mb-3">
+          {lang === "ka" ? "თბილისის ბინების ფასები რაიონების მიხედვით" : "Tbilisi Apartment Prices by District"}
+        </h1>
+        <p className="text-white/75 text-base mb-6">
+          {lang === "ka"
+            ? "შეამოწმეთ რეალური საბაზრო ფასები, ისტორიული ტრენდები და კვადრატულის მედიანა 40-ზე მეტ რაიონში (ვაკე, საბურთალო, მთაწმინდა, დიდი დიღომი და სხვ.)."
+            : "Check real market prices, historical trends, and median price per sqm across 40+ Tbilisi districts (Vake, Saburtalo, Mtatsminda, Didi Dighomi & more)."}
+        </p>
+        <div className="w-8 h-8 border-2 border-white border-t-transparent rounded-full animate-spin mx-auto"></div>
       </div>
     </div>
   );
