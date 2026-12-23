@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useEffect } from 'react';
 
 export default function TickerBar() {
@@ -8,7 +8,7 @@ export default function TickerBar() {
     async function load() {
       try {
         const [fxResult, pricesResult, rentsResult] = await Promise.allSettled([
-          fetch('https://api.frankfurter.app/latest?from=USD&to=GEL').then(r => r.json()),
+          Promise.resolve({ rates: { GEL: 2.5843 } }),
           fetch('/data/prices.json').then(r => r.json()),
           fetch('/data/rents.json').then(r => r.json()),
         ]);

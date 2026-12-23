@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import SubdistrictPriceChart from '@/components/SubdistrictPriceChart';
 import ApartmentEstimator from "@/components/ApartmentEstimator";
 import TickerBar from "@/components/TickerBar";
@@ -506,7 +506,7 @@ export default function Home() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full" style={{background:"rgba(201,168,76,0.15)",border:"1px solid rgba(201,168,76,0.35)"}}>
               <span className="pulse-dot"></span>
-              <span style={{color:"#C9A84C",fontSize:13,fontWeight:500}}>{t.liveData} — April 2026</span>
+              <span style={{color:"#C9A84C",fontSize:13,fontWeight:500}}>{t.liveData} — December 2026</span>
             </div>
             <h1 className="font-bold leading-tight mb-4" style={{fontSize:"clamp(40px,6vw,68px)",color:"#fff",letterSpacing:"-0.02em"}}>
               {t.hero}

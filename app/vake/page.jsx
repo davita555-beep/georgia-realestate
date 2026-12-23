@@ -1,6 +1,6 @@
-export const metadata = {
+﻿export const metadata = {
   title: "Vake Apartment Prices 2026 | TbilisiPrice.ge",
-  description: "Vake district apartment prices in Tbilisi. Average $2,380/sqm. Updated April 2026.",
+  description: "Vake district apartment prices in Tbilisi. Average $2,380/sqm. Updated December 2026.",
 };
 
 export default function DistrictPage() {
@@ -23,7 +23,7 @@ export default function DistrictPage() {
         <div className="max-w-5xl mx-auto">
           <p style={{color:"rgba(201,168,76,0.7)",fontSize:13,fontWeight:500,marginBottom:10}}>Tbilisi / Vake</p>
           <h1 style={{fontSize:"clamp(36px,5vw,56px)",fontWeight:800,color:"#fff",letterSpacing:"-0.02em",marginBottom:8}}>ვაკე — Vake</h1>
-          <p style={{color:"rgba(255,255,255,0.5)",fontSize:16}}>Apartment prices · April 2026</p>
+          <p style={{color:"rgba(255,255,255,0.5)",fontSize:16}}>Apartment prices · December 2026</p>
         </div>
       </section>
 

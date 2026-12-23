@@ -1,4 +1,4 @@
-import os
+﻿import os
 
 BASE_DIR = os.path.join(os.path.dirname(__file__), "..", "app")
 
@@ -31,7 +31,7 @@ def make(slug, en, ka, base, yoy, segment, pc, yc):
     return (
         'export const metadata = {\n'
         f'  title: "{en} Apartment Prices 2026 | TbilisiPrice.ge",\n'
-        f'  description: "{en} district apartment prices in Tbilisi. Average ${base:,}/sqm. Updated April 2026.",\n'
+        f'  description: "{en} district apartment prices in Tbilisi. Average ${base:,}/sqm. Updated December 2026.",\n'
         '};\n'
         'export default function DistrictPage() {\n'
         '  return (\n'
@@ -49,7 +49,7 @@ def make(slug, en, ka, base, yoy, segment, pc, yc):
         '        <div className="max-w-5xl mx-auto">\n'
         f'          <p style={{{{color:"rgba(201,168,76,0.7)",fontSize:13,fontWeight:500,marginBottom:10}}}}>Tbilisi / {en}</p>\n'
         f'          <h1 style={{{{fontSize:"clamp(36px,5vw,56px)",fontWeight:800,color:"#fff",letterSpacing:"-0.02em",marginBottom:8}}}}>{ka} &#8212; {en}</h1>\n'
-        '          <p style={{color:"rgba(255,255,255,0.5)",fontSize:16}}>Apartment prices &#183; April 2026</p>\n'
+        '          <p style={{color:"rgba(255,255,255,0.5)",fontSize:16}}>Apartment prices &#183; December 2026</p>\n'
         '        </div>\n'
         '      </section>\n'
         '      <section style={{padding:"64px 24px"}}>\n'

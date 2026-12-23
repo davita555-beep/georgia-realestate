@@ -1,6 +1,6 @@
-export const metadata = {
+﻿export const metadata = {
   title: "Ponichala Apartment Prices 2026 | TbilisiPrice.ge",
-  description: "Ponichala district apartment prices in Tbilisi. Average $750/sqm. Updated April 2026.",
+  description: "Ponichala district apartment prices in Tbilisi. Average $750/sqm. Updated December 2026.",
 };
 export default function DistrictPage() {
   return (
@@ -18,7 +18,7 @@ export default function DistrictPage() {
         <div className="max-w-5xl mx-auto">
           <p style={{color:"rgba(201,168,76,0.7)",fontSize:13,fontWeight:500,marginBottom:10}}>Tbilisi / Ponichala</p>
           <h1 style={{fontSize:"clamp(36px,5vw,56px)",fontWeight:800,color:"#fff",letterSpacing:"-0.02em",marginBottom:8}}>პონიჭალა &#8212; Ponichala</h1>
-          <p style={{color:"rgba(255,255,255,0.5)",fontSize:16}}>Apartment prices &#183; April 2026</p>
+          <p style={{color:"rgba(255,255,255,0.5)",fontSize:16}}>Apartment prices &#183; December 2026</p>
         </div>
       </section>
       <section style={{padding:"64px 24px"}}>
