@@ -1,316 +1,312 @@
-{
-  "usd_gel_rate": 2.5843,
-  "districts": {
-    "აბანოთუბანი": {
-      "sample_size": 16,
-      "median_usd_per_sqm": 1894.0
-    },
-    "ავლაბარი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1857.0
-    },
-    "ავჭალა": {
-      "sample_size": 124,
-      "median_usd_per_sqm": 1273.0
-    },
-    "აფრიკის დასახლება": {
-      "sample_size": 126,
-      "median_usd_per_sqm": 1103.0
-    },
-    "ბაგები": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1911.0
-    },
-    "გასაყიდი ბინები საბურთალოზე": {
-      "sample_size": 10,
-      "median_usd_per_sqm": 2066.13
-    },
-    "გლდანი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1329.0
-    },
-    "დიდუბე": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1632.5
-    },
-    "დიღმის მასივი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1491.0
-    },
-    "დიღომი": {
-      "sample_size": 382,
-      "median_usd_per_sqm": 1344.5
-    },
-    "ელია": {
-      "sample_size": 126,
-      "median_usd_per_sqm": 1480.0
-    },
-    "ვაზისუბანი": {
-      "sample_size": 126,
-      "median_usd_per_sqm": 1250.5
-    },
-    "ვაკე": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 2188.0
-    },
-    "ვაჟა-ფშაველას კვარტლები": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1788.0
-    },
-    "ვარკეთილი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1300.0
-    },
-    "ვაშლიჯვარი": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1345.0
-    },
-    "ვერა": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 2119.0
-    },
-    "ვეძისი": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1858.0
-    },
-    "ზაჰესი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1000.0
-    },
-    "თემქა": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1257.0
-    },
-    "ივერთუბანი": {
-      "sample_size": 101,
-      "median_usd_per_sqm": 1250.0
-    },
-    "ისანი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1486.0
-    },
-    "კონიაკის დასახლება": {
-      "sample_size": 33,
-      "median_usd_per_sqm": 1250.0
-    },
-    "კუკია": {
-      "sample_size": 20,
-      "median_usd_per_sqm": 1161.5
-    },
-    "ლილო": {
-      "sample_size": 125,
-      "median_usd_per_sqm": 1069.0
-    },
-    "ლისის ტბა": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1734.5
-    },
-    "მესამე მასივი": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1255.0
-    },
-    "მთაწმინდა": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1792.0
-    },
-    "მუხიანი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1277.0
-    },
-    "ნავთლუღი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1321.0
-    },
-    "ნაძალადევი": {
-      "sample_size": 128,
-      "median_usd_per_sqm": 1644.5
-    },
-    "ნუცუბიძის ფერდობი": {
-      "sample_size": 124,
-      "median_usd_per_sqm": 1429.0
-    },
-    "ორთაჭალა": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1819.0
-    },
-    "ორხევი": {
-      "sample_size": 24,
-      "median_usd_per_sqm": 1151.0
-    },
-    "საბურთალო": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 1896.0
-    },
-    "სამგორი": {
-      "sample_size": 125,
-      "median_usd_per_sqm": 1426.0
-    },
-    "სანზონა": {
-      "sample_size": 126,
-      "median_usd_per_sqm": 1320.0
-    },
-    "სვანეთის უბანი": {
-      "sample_size": 13,
-      "median_usd_per_sqm": 1100.0
-    },
-    "სოლოლაკი": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 2063.0
-    },
-    "ფონიჭალა": {
-      "sample_size": 127,
-      "median_usd_per_sqm": 896.0
-    },
-    "ჩუღურეთი": {
-      "sample_size": 126,
-      "median_usd_per_sqm": 1743.0
-    }
-  },
-  "approved_deals": [
-    {
-      "listing_id": 31602747,
-      "district": "სოლოლაკი",
-      "area_m2": 160.0,
-      "usd_per_sqm": 938.0,
-      "price_usd": 150080,
-      "condition": "needs_renovation",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-sololakshi-31602747",
-      "district_median": 2063.0,
-      "discount_pct": 54.5
-    },
-    {
-      "listing_id": 35326138,
-      "district": "ავლაბარი",
-      "area_m2": 38.0,
-      "usd_per_sqm": 869.0,
-      "price_usd": 33022,
-      "condition": "old_renovation",
-      "project_type": null,
-      "href": "/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-avlabarshi-35326138",
-      "district_median": 1857.0,
-      "discount_pct": 53.2
-    },
-    {
-      "listing_id": 35299577,
-      "district": "ფონიჭალა",
-      "area_m2": 90.0,
-      "usd_per_sqm": 423.0,
-      "price_usd": 38070,
-      "condition": "renovated",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35299577",
-      "district_median": 896.0,
-      "discount_pct": 52.8
-    },
-    {
-      "listing_id": 35298370,
-      "district": "ფონიჭალა",
-      "area_m2": 90.0,
-      "usd_per_sqm": 423.0,
-      "price_usd": 38070,
-      "condition": "old_renovation",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35298370",
-      "district_median": 896.0,
-      "discount_pct": 52.8
-    },
-    {
-      "listing_id": 35288142,
-      "district": "ფონიჭალა",
-      "area_m2": 90.0,
-      "usd_per_sqm": 423.0,
-      "price_usd": 38070,
-      "condition": "renovated",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35288142",
-      "district_median": 896.0,
-      "discount_pct": 52.8
-    },
-    {
-      "listing_id": 35181919,
-      "district": "ვაჟა-ფშაველას კვარტლები",
-      "area_m2": 55.0,
-      "usd_per_sqm": 855.0,
-      "price_usd": 47025,
-      "condition": "old_renovation",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-2-otaxiani-bina-vazha-fshavelas-kvartlebshi-35181919",
-      "district_median": 1788.0,
-      "discount_pct": 52.2
-    },
-    {
-      "listing_id": 34153266,
-      "district": "დიღომი",
-      "area_m2": 205.0,
-      "usd_per_sqm": 644.0,
-      "price_usd": 132020,
-      "condition": "black_frame",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-6-otaxiani-bina-did-dighomshi-34153266",
-      "district_median": 1344.5,
-      "discount_pct": 52.1
-    },
-    {
-      "listing_id": 34714796,
-      "district": "ავლაბარი",
-      "area_m2": 100.0,
-      "usd_per_sqm": 900.0,
-      "price_usd": 90000,
-      "condition": "old_renovation",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-avlabarshi-34714796",
-      "district_median": 1857.0,
-      "discount_pct": 51.5
-    },
-    {
-      "listing_id": 35355780,
-      "district": "ვერა",
-      "area_m2": 70.0,
-      "usd_per_sqm": 1029.0,
-      "price_usd": 72030,
-      "condition": "old_renovation",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-veraze-35355780",
-      "district_median": 2119.0,
-      "discount_pct": 51.4
-    },
-    {
-      "listing_id": 32842447,
-      "district": "ჩუღურეთი",
-      "area_m2": 259.48,
-      "usd_per_sqm": 848.0,
-      "price_usd": 220039,
-      "condition": "renovated",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-5-otaxiani-bina-chughuretshi-32842447",
-      "district_median": 1743.0,
-      "discount_pct": 51.3
-    },
-    {
-      "listing_id": 35350311,
-      "district": "ბაგები",
-      "area_m2": 64.0,
-      "usd_per_sqm": 938.0,
-      "price_usd": 60032,
-      "condition": "needs_renovation",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-bagebshi-35350311",
-      "district_median": 1911.0,
-      "discount_pct": 50.9
-    },
-    {
-      "listing_id": 35302572,
-      "district": "ვაზისუბანი",
-      "area_m2": 268.0,
-      "usd_per_sqm": 620.0,
-      "price_usd": 166160,
-      "condition": "black_frame",
-      "project_type": "non_standard",
-      "href": "/ka/udzravi-qoneba/iyideba-4-otaxiani-bina-vazisubanshi-35302572",
-      "district_median": 1250.5,
-      "discount_pct": 50.4
-    }
-  ],
-  "rejected_count": 13
+﻿{
+    "usd_gel_rate":  2.5843,
+    "districts":  {
+                      "აბანოთუბანი":  {
+                                          "sample_size":  16,
+                                          "median_usd_per_sqm":  1894.0
+                                      },
+                      "ავლაბარი":  {
+                                       "sample_size":  127,
+                                       "median_usd_per_sqm":  1857.0
+                                   },
+                      "ავჭალა":  {
+                                     "sample_size":  124,
+                                     "median_usd_per_sqm":  1273.0
+                                 },
+                      "აფრიკის დასახლება":  {
+                                                "sample_size":  126,
+                                                "median_usd_per_sqm":  1103.0
+                                            },
+                      "ბაგები":  {
+                                     "sample_size":  127,
+                                     "median_usd_per_sqm":  1911.0
+                                 },
+                      "გლდანი":  {
+                                     "sample_size":  127,
+                                     "median_usd_per_sqm":  1329.0
+                                 },
+                      "დიდუბე":  {
+                                     "sample_size":  128,
+                                     "median_usd_per_sqm":  1632.5
+                                 },
+                      "დიღმის მასივი":  {
+                                            "sample_size":  127,
+                                            "median_usd_per_sqm":  1491.0
+                                        },
+                      "დიღომი":  {
+                                     "sample_size":  382,
+                                     "median_usd_per_sqm":  1344.5
+                                 },
+                      "ელია":  {
+                                   "sample_size":  126,
+                                   "median_usd_per_sqm":  1480.0
+                               },
+                      "ვაზისუბანი":  {
+                                         "sample_size":  126,
+                                         "median_usd_per_sqm":  1250.5
+                                     },
+                      "ვაკე":  {
+                                   "sample_size":  128,
+                                   "median_usd_per_sqm":  2188.0
+                               },
+                      "ვაჟა-ფშაველას კვარტლები":  {
+                                                      "sample_size":  127,
+                                                      "median_usd_per_sqm":  1788.0
+                                                  },
+                      "ვარკეთილი":  {
+                                        "sample_size":  127,
+                                        "median_usd_per_sqm":  1300.0
+                                    },
+                      "ვაშლიჯვარი":  {
+                                         "sample_size":  128,
+                                         "median_usd_per_sqm":  1345.0
+                                     },
+                      "ვერა":  {
+                                   "sample_size":  128,
+                                   "median_usd_per_sqm":  2119.0
+                               },
+                      "ვეძისი":  {
+                                     "sample_size":  128,
+                                     "median_usd_per_sqm":  1858.0
+                                 },
+                      "ზაჰესი":  {
+                                     "sample_size":  127,
+                                     "median_usd_per_sqm":  1000.0
+                                 },
+                      "თემქა":  {
+                                    "sample_size":  128,
+                                    "median_usd_per_sqm":  1257.0
+                                },
+                      "ივერთუბანი":  {
+                                         "sample_size":  101,
+                                         "median_usd_per_sqm":  1250.0
+                                     },
+                      "ისანი":  {
+                                    "sample_size":  127,
+                                    "median_usd_per_sqm":  1486.0
+                                },
+                      "კონიაკის დასახლება":  {
+                                                 "sample_size":  33,
+                                                 "median_usd_per_sqm":  1250.0
+                                             },
+                      "კუკია":  {
+                                    "sample_size":  20,
+                                    "median_usd_per_sqm":  1161.5
+                                },
+                      "ლილო":  {
+                                   "sample_size":  125,
+                                   "median_usd_per_sqm":  1069.0
+                               },
+                      "ლისის ტბა":  {
+                                        "sample_size":  128,
+                                        "median_usd_per_sqm":  1734.5
+                                    },
+                      "მესამე მასივი":  {
+                                            "sample_size":  128,
+                                            "median_usd_per_sqm":  1255.0
+                                        },
+                      "მთაწმინდა":  {
+                                        "sample_size":  127,
+                                        "median_usd_per_sqm":  1792.0
+                                    },
+                      "მუხიანი":  {
+                                      "sample_size":  127,
+                                      "median_usd_per_sqm":  1277.0
+                                  },
+                      "ნავთლუღი":  {
+                                       "sample_size":  127,
+                                       "median_usd_per_sqm":  1321.0
+                                   },
+                      "ნაძალადევი":  {
+                                         "sample_size":  128,
+                                         "median_usd_per_sqm":  1644.5
+                                     },
+                      "ნუცუბიძის ფერდობი":  {
+                                                "sample_size":  124,
+                                                "median_usd_per_sqm":  1429.0
+                                            },
+                      "ორთაჭალა":  {
+                                       "sample_size":  127,
+                                       "median_usd_per_sqm":  1819.0
+                                   },
+                      "ორხევი":  {
+                                     "sample_size":  24,
+                                     "median_usd_per_sqm":  1151.0
+                                 },
+                      "საბურთალო":  {
+                                        "sample_size":  127,
+                                        "median_usd_per_sqm":  1896.0
+                                    },
+                      "სამგორი":  {
+                                      "sample_size":  125,
+                                      "median_usd_per_sqm":  1426.0
+                                  },
+                      "სანზონა":  {
+                                      "sample_size":  126,
+                                      "median_usd_per_sqm":  1320.0
+                                  },
+                      "სვანეთის უბანი":  {
+                                             "sample_size":  13,
+                                             "median_usd_per_sqm":  1100.0
+                                         },
+                      "სოლოლაკი":  {
+                                       "sample_size":  127,
+                                       "median_usd_per_sqm":  2063.0
+                                   },
+                      "ფონიჭალა":  {
+                                       "sample_size":  127,
+                                       "median_usd_per_sqm":  896.0
+                                   },
+                      "ჩუღურეთი":  {
+                                       "sample_size":  126,
+                                       "median_usd_per_sqm":  1743.0
+                                   }
+                  },
+    "approved_deals":  [
+                           {
+                               "listing_id":  31602747,
+                               "district":  "სოლოლაკი",
+                               "area_m2":  160.0,
+                               "usd_per_sqm":  938.0,
+                               "price_usd":  150080,
+                               "condition":  "needs_renovation",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-sololakshi-31602747",
+                               "district_median":  2063.0,
+                               "discount_pct":  54.5
+                           },
+                           {
+                               "listing_id":  35326138,
+                               "district":  "ავლაბარი",
+                               "area_m2":  38.0,
+                               "usd_per_sqm":  869.0,
+                               "price_usd":  33022,
+                               "condition":  "old_renovation",
+                               "project_type":  null,
+                               "href":  "/ka/udzravi-qoneba/iyideba-1-otaxiani-bina-avlabarshi-35326138",
+                               "district_median":  1857.0,
+                               "discount_pct":  53.2
+                           },
+                           {
+                               "listing_id":  35299577,
+                               "district":  "ფონიჭალა",
+                               "area_m2":  90.0,
+                               "usd_per_sqm":  423.0,
+                               "price_usd":  38070,
+                               "condition":  "renovated",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35299577",
+                               "district_median":  896.0,
+                               "discount_pct":  52.8
+                           },
+                           {
+                               "listing_id":  35298370,
+                               "district":  "ფონიჭალა",
+                               "area_m2":  90.0,
+                               "usd_per_sqm":  423.0,
+                               "price_usd":  38070,
+                               "condition":  "old_renovation",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35298370",
+                               "district_median":  896.0,
+                               "discount_pct":  52.8
+                           },
+                           {
+                               "listing_id":  35288142,
+                               "district":  "ფონიჭალა",
+                               "area_m2":  90.0,
+                               "usd_per_sqm":  423.0,
+                               "price_usd":  38070,
+                               "condition":  "renovated",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-fonitchalashi-35288142",
+                               "district_median":  896.0,
+                               "discount_pct":  52.8
+                           },
+                           {
+                               "listing_id":  35181919,
+                               "district":  "ვაჟა-ფშაველას კვარტლები",
+                               "area_m2":  55.0,
+                               "usd_per_sqm":  855.0,
+                               "price_usd":  47025,
+                               "condition":  "old_renovation",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-2-otaxiani-bina-vazha-fshavelas-kvartlebshi-35181919",
+                               "district_median":  1788.0,
+                               "discount_pct":  52.2
+                           },
+                           {
+                               "listing_id":  34153266,
+                               "district":  "დიღომი",
+                               "area_m2":  205.0,
+                               "usd_per_sqm":  644.0,
+                               "price_usd":  132020,
+                               "condition":  "black_frame",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-6-otaxiani-bina-did-dighomshi-34153266",
+                               "district_median":  1344.5,
+                               "discount_pct":  52.1
+                           },
+                           {
+                               "listing_id":  34714796,
+                               "district":  "ავლაბარი",
+                               "area_m2":  100.0,
+                               "usd_per_sqm":  900.0,
+                               "price_usd":  90000,
+                               "condition":  "old_renovation",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-avlabarshi-34714796",
+                               "district_median":  1857.0,
+                               "discount_pct":  51.5
+                           },
+                           {
+                               "listing_id":  35355780,
+                               "district":  "ვერა",
+                               "area_m2":  70.0,
+                               "usd_per_sqm":  1029.0,
+                               "price_usd":  72030,
+                               "condition":  "old_renovation",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-veraze-35355780",
+                               "district_median":  2119.0,
+                               "discount_pct":  51.4
+                           },
+                           {
+                               "listing_id":  32842447,
+                               "district":  "ჩუღურეთი",
+                               "area_m2":  259.48,
+                               "usd_per_sqm":  848.0,
+                               "price_usd":  220039,
+                               "condition":  "renovated",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-5-otaxiani-bina-chughuretshi-32842447",
+                               "district_median":  1743.0,
+                               "discount_pct":  51.3
+                           },
+                           {
+                               "listing_id":  35350311,
+                               "district":  "ბაგები",
+                               "area_m2":  64.0,
+                               "usd_per_sqm":  938.0,
+                               "price_usd":  60032,
+                               "condition":  "needs_renovation",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-3-otaxiani-bina-bagebshi-35350311",
+                               "district_median":  1911.0,
+                               "discount_pct":  50.9
+                           },
+                           {
+                               "listing_id":  35302572,
+                               "district":  "ვაზისუბანი",
+                               "area_m2":  268.0,
+                               "usd_per_sqm":  620.0,
+                               "price_usd":  166160,
+                               "condition":  "black_frame",
+                               "project_type":  "non_standard",
+                               "href":  "/ka/udzravi-qoneba/iyideba-4-otaxiani-bina-vazisubanshi-35302572",
+                               "district_median":  1250.5,
+                               "discount_pct":  50.4
+                           }
+                       ],
+    "rejected_count":  13
 }
